@@ -1,5 +1,5 @@
 # 💫 About Me:
-hey i am yashika bhatia a software developer who is more keen into building things and understanding logic. i am into backend logic , data and scalable systems i like breaking stuff<br>fixing it optimising it until it all makess sense
+Hey, I’m Yashika Bhatia  a software developer who enjoys building things and understanding how they work under the hood. I’m deeply interested in backend engineering, data, and scalable systems. I like breaking systems apart, fixing what doesn’t work, and optimizing until everything clicks. I care about clean logic, thoughtful design, and writing code that actually makes sense in the real world. Always learning, always improving, and always shipping.
 
 
 ## 🌐 Socials:
