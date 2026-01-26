@@ -1,4 +1,4 @@
-# 💫 About Me:
+ 💫 About Me:
 Hey, I’m Yashika Bhatia  a software developer who enjoys building things and understanding how they work under the hood. I’m deeply interested in backend engineering, data, and scalable systems. I like breaking systems apart, fixing what doesn’t work, and optimizing until everything clicks. I care about clean logic, thoughtful design, and writing code that actually makes sense in the real world. Always learning, always improving, and always shipping.
 
 
