@@ -118,6 +118,13 @@ I'm learning to reproduce bugs, test pull requests and check whether tests reall
 
 <sub>These pull requests were written by other contributors. My work here was testing them.</sub>
 
+| Project | Contribution | Status |
+|---|---|---|
+| [vacanza/holidays #4373](https://github.com/vacanza/holidays/pull/4373) | Fixed India's 2027 Holi and Mahavir Jayanti dates (issue I reported) | 🟣 Merged |
+| [vacanza/holidays #4311](https://github.com/vacanza/holidays/pull/4311) | Confirmed India's 2027 Islamic holiday dates from official sources | 🟣 Merged, v0.110 |
+| vacanza/holidays (Greenland) | Migrated Greenland tests to the per-holiday standard | 🟣 Merged, v0.110 |
+| [django/django #22348](https://github.com/django/django/pull/22348) | Tested a SQLite fix; my feedback led to updated tests | 🔍 Review |
+
 ---
 
 ## 🛠️ Tech toolbox
